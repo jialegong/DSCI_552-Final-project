@@ -1,0 +1,13 @@
+/data
+/data_resized
+/.keras_cache
+/.mplconfig/
+/results/
+/scene_dataset.zip
+*.keras
+*.h5
+*.part
+__pycache__/
+.ipynb_checkpoints/
+.virtual_documents/
+.DS_Store
