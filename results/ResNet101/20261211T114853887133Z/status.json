@@ -3,5 +3,5 @@
   "training_complete": true,
   "epochs_completed": 20,
   "best_epoch": 19,
-  "state": "trained"
+  "state": "complete"
 }

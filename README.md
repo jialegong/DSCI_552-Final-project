@@ -22,6 +22,6 @@ The original training data contains 16,034 images; per-class validation sampling
 
 All four models (ResNet50, ResNet101, EfficientNetB0, and VGG16) completed 20 epochs each, with batch size 5. Best checkpoints are selected using minimum validation loss. The notebook retains executed training outputs and all four training curves. Training histories and curve images are also included under `results/`.
 
-Part (c)(v) evaluation is not complete in this snapshot; its existing interrupted output is retained. Precision, Recall, AUC, and F1 results will be added after evaluation finishes.
+Part (c)(v) evaluation is complete. The notebook includes all 12 result rows: four models evaluated on training, validation, and test sets. Each row reports macro Precision, Recall, F1, and macro one-vs-rest AUC. The combined table is available in [results/all_model_metrics.csv](results/all_model_metrics.csv); each model run also includes its own `metrics.csv`.
 
-Saved model checkpoints, datasets, and local caches are excluded. Running the training cells again creates new checkpoints locally; evaluating existing runs requires their local `best.keras` files. These large checkpoints are not included in this repository.
+Saved model checkpoints, datasets, and local caches are excluded. Running the training cells again creates new checkpoints locally; part (c)(v) reads the saved `metrics.csv` files when available. Recomputing predictions requires the corresponding local `best.keras` files. These large checkpoints are not included in this repository.
